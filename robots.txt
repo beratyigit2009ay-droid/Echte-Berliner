@@ -1,0 +1,6 @@
+# Echte Baerliner Augsburg-Haunstetten - https://echteberliner.site
+# Alle Suchmaschinen duerfen die ganze Seite lesen.
+User-agent: *
+Allow: /
+
+Sitemap: https://echteberliner.site/sitemap.xml
